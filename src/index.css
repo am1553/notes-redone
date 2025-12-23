@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+/* Fonts (simple approach). If you later want self-hosting, you can swap this out. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Palette */
+  --neutral-0: #ffffff;
+  --neutral-50: #f5f7fa;
+  --neutral-100: #f3f5f8;
+  --neutral-200: #e0e4ea;
+  --neutral-300: #cacfd8;
+  --neutral-400: #99a0ae;
+  --neutral-500: #717784;
+  --neutral-600: #525866;
+  --neutral-700: #2b303b;
+  --neutral-800: #232530;
+  --neutral-900: #191b25;
+  --neutral-950: #0e121b;
+
+  --blue-50: #ebf1ff;
+  --blue-500: #335cff;
+  --blue-700: #2547d0;
+
+  --green-100: #d1fbe9;
+  --green-500: #21c16b;
+
+  --red-100: #ffd5d8;
+  --red-500: #fb3748;
+
+  /* Semantic */
+  --bg: var(--neutral-0);
+  --surface: var(--neutral-50);
+  --surface-2: var(--neutral-100);
+  --border: var(--neutral-200);
+  --text: var(--neutral-950);
+  --text-muted: var(--neutral-600);
+
+  --primary: var(--blue-500);
+  --primary-fg: var(--neutral-0);
+
+  --success: var(--green-500);
+  --success-bg: var(--green-100);
+
+  --danger: var(--red-500);
+  --danger-bg: var(--red-100);
+
+  /* Active font (user-selected) */
+  --font-brand: Inter;
+}
+
+.dark {
+  --bg: var(--neutral-950);
+  --surface: var(--neutral-900);
+  --surface-2: var(--neutral-800);
+  --border: var(--neutral-700);
+  --text: var(--neutral-50);
+  --text-muted: var(--neutral-300);
+
+  --success-bg: var(--neutral-900);
+  --danger-bg: var(--neutral-900);
+}
+
+/* Font selection helpers */
+.font-theme-inter {
+  --font-brand: Inter;
+}
+.font-theme-serif {
+  --font-brand: "Noto Serif";
+}
+.font-theme-mono {
+  --font-brand: "Source Code Pro";
+}
+
+@layer utilities {
+  /* Semantic helpers */
+  .bg-bg {
+    background-color: var(--bg);
+  }
+  .bg-surface {
+    background-color: var(--surface);
+  }
+  .bg-surface-2 {
+    background-color: var(--surface-2);
+  }
+  .border-border {
+    border-color: var(--border);
+  }
+  .text-text {
+    color: var(--text);
+  }
+  .text-text-muted {
+    color: var(--text-muted);
+  }
+
+  .bg-primary {
+    background-color: var(--primary);
+  }
+  .text-primary-fg {
+    color: var(--primary-fg);
+  }
+  .text-primary {
+    color: var(--primary);
+  }
+
+  .text-success {
+    color: var(--success);
+  }
+  .bg-success-bg {
+    background-color: var(--success-bg);
+  }
+
+  .text-danger {
+    color: var(--danger);
+  }
+  .bg-danger-bg {
+    background-color: var(--danger-bg);
+  }
+
+  .font-brand {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /* Text presets */
+  .text-p1 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.020833em;
+    font-weight: 700;
+  }
+  .text-p2 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+  .text-p3 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: -0.01875em;
+    font-weight: 600;
+  }
+  .text-p4 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.014286em;
+    font-weight: 500;
+  }
+  .text-p5 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.014286em;
+    font-weight: 400;
+  }
+  .text-p6 {
+    font-family: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: -0.016667em;
+    font-weight: 400;
+  }
+}
